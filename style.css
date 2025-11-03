@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --White: hsl(0, 0%, 100%);
+  --Stone-100: hsl(30, 54%, 90%);
+  --Stone-150: hsl(30, 18%, 87%);
+  --Stone-600: hsl(30, 10%, 34%);
+  --Stone-900: hsl(24, 5%, 18%);
+  --Brown-800: hsl(14, 45%, 36%);
+  --Rose-800: hsl(332, 51%, 32%);
+  --Rose-50: hsl(330, 100%, 98%);
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+}
+.recipe__image {
+  margin-bottom: 1rem;
+}
+
+.recipe__image img {
+  width: 100%;
+}
+
+.recipe__info,
+.recipe__ingredients,
+.recipe__instructions,
+.recipe__nutrition {
+  padding: 1.5rem;
+}
+
+.recipe__info-name {
+  font-size: clamp(2.5rem, 3rem, 3.5rem);
+  color: var(--Stone-900);
+  font-family: "Young Serif", serif;
+  margin-bottom: 1rem;
+}
+
+.recipe__info-description,
+.recipe__nutrition-description {
+  color: var(--Stone-600);
+  line-height: 1.5;
+  margin-bottom: 1rem;
+  font-size: 16px;
+}
+
+.recipe__times {
+  background-color: var(--Rose-50);
+  border-radius: 15px;
+  padding: 1.5rem;
+}
+
+.recipe__times-title {
+  color: var(--Rose-800);
+  padding: 0.5rem;
+}
+
+.recipe__list {
+  padding: 1.5rem;
+}
+
+.recipe__info .recipe__list {
+  list-style: disc;
+}
+
+.recipe__item {
+  color: var(--Rose-800);
+  margin-bottom: 1rem;
+}
+
+.recipe__item p,
+.recipe__item span {
+  color: var(--Stone-600);
+}
+
+.recipe__item p {
+  display: inline;
+  line-height: 1.5;
+  font-size: clamp(0.5rem, 1rem, 1.5rem);
+  margin-left: 0.5rem;
+}
+
+.recipe__item span {
+  font-weight: 700;
+}
+
+.recipe__ingredients-title,
+.recipe__instructions-title,
+.recipe__nutrition-title {
+  font-family: "Young Serif", serif;
+  color: var(--Brown-800);
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+
+.recipe__nutrition-taple {
+  border-collapse: collapse;
+}
+
+.recipe__nutrition-taple th,
+.recipe__nutrition-taple td {
+  width: 60%;
+  text-align: start;
+  padding: 0.5rem;
+  border-bottom: 1px solid var(--Stone-150);
+}
+
+.recipe__nutrition-taple th {
+  color: var(--Stone-600);
+  font-weight: normal;
+}
+
+.recipe__nutrition-taple td {
+  color: var(--Brown-800);
+  font-weight: 600;
+}
+
+.recipe__nutrition-taple tr:last-child td,
+.recipe__nutrition-taple tr:last-child th {
+  border-bottom: none;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/outfit/Outfit-VariableFont_wght.ttf")
+    format("truetype");
+}
+
+@font-face {
+  font-family: "YoungSerif";
+  src: url("./assets/fonts/young-serif/YoungSerif-Regular.ttf")
+    format("truetype");
+}
+
+@media (min-width: 768px) {
+  body {
+    background-color: var(--Rose-50);
+    display: flex;
+    justify-content: center;
+  }
+
+  .container {
+    width: 50%;
+    background-color: var(--White);
+    padding: 1.5rem;
+    border-radius: 15px;
+    margin: 2rem;
+  }
+
+  .recipe__image img {
+    border-radius: 15px;
+  }
+}
